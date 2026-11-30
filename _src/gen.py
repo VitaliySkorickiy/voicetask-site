@@ -8,6 +8,9 @@ CH='https://t.me/voicetask_app'
 APK_RELEASE='https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk'
 APK_HREF=RUSTORE  # до релиза кнопка ведёт в RuStore; после релиза: APK_HREF=APK_RELEASE
 EMAIL='zarias@yandex.ru'
+PHONE='+7 978 702-45-85'
+PHONE_TEL='+79787024585'
+PHONE_HTML='<a href="tel:+79787024585">+7 978 702-45-85</a>'
 NAME='Скорицкий Виталий Владимирович'
 INN='911005905782'
 APP='Голосовые заметки'
@@ -40,7 +43,7 @@ def page(title, body, desc=None, full_nav=False):
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>{NAME}</strong>, ИНН {INN}, самозанятый (НПД).</p>
-    <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a> · Telegram: <a href="{BOT}">@voicetask_proo_bot</a> · Канал: <a href="{CH}">@voicetask_app</a></p>
+    <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a> · Телефон: {PHONE_HTML} · Telegram: <a href="{BOT}">@voicetask_proo_bot</a> · Канал: <a href="{CH}">@voicetask_app</a></p>
     <p>© 2026 «{APP} Offline». Приложение для Android.</p>
   </div>
 </footer>
@@ -51,7 +54,7 @@ def page(title, body, desc=None, full_nav=False):
 def legal(title, h1, inner):
     return page(f'{title} — {APP}', f'<main class="wrap legal">\n<h1>{h1}</h1>\n<p><strong>{ED}</strong></p>\n{inner}\n<p class="back"><a href="index.html">← На главную</a></p>\n</main>')
 
-contacts_block = f'''<p>{NAME}<br>ИНН {INN}<br>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Telegram: <a href="{BOT}">@voicetask_proo_bot</a></p>'''
+contacts_block = f'''<p>{NAME}<br>ИНН {INN}<br>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Телефон: {PHONE_HTML}<br>Telegram: <a href="{BOT}">@voicetask_proo_bot</a></p>'''
 
 slides_alt = ['обзор приложения','голосовой ввод','работа без интернета','приватность','умные даты','напоминания','календарь','длинные заметки','сценарии','Pro за 199 ₽']
 slides = '\n'.join(f'      <a class="slide" href="slides/{i:02d}.jpg"><img src="slides/{i:02d}.jpg" alt="Слайд {i}: {a}" loading="lazy"></a>' for i,a in enumerate(slides_alt,1))
@@ -220,6 +223,7 @@ index_body = f'''<main>
     ИНН {INN}, самозанятый (налог на профессиональный доход)<br>
     Краснодар</p>
     <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>
+    Телефон: {PHONE_HTML}<br>
     Telegram-бот: <a href="{BOT}">@voicetask_proo_bot</a><br>
     Канал: <a href="{CH}">@voicetask_app</a><br>
     RuStore: <a href="{RUSTORE}">«{APP} Offline»</a></p>
@@ -257,7 +261,7 @@ privacy = f'''<p>Приложение «{APP}» («{APP} Offline» в RuStore, �
 <p>По вопросам конфиденциальности: <a href="mailto:{EMAIL}"><strong>{EMAIL}</strong></a></p>
 {contacts_block}'''
 
-offer = f'''<p>{NAME}, ИНН {INN}, применяющий специальный налоговый режим «Налог на профессиональный доход» (самозанятый), адрес для корреспонденции: Краснодар, e-mail: {EMAIL}, Telegram: @voicetask_proo_bot, сайт: <a href="{SITE}">{SITE}</a> (далее — <strong>Лицензиар</strong>), публикует настоящую оферту, адресованную любому дееспособному лицу (далее — <strong>Пользователь</strong>), о заключении лицензионного договора на использование программы для ЭВМ «{APP}» на изложенных ниже условиях.</p>
+offer = f'''<p>{NAME}, ИНН {INN}, применяющий специальный налоговый режим «Налог на профессиональный доход» (самозанятый), адрес для корреспонденции: Краснодар, e-mail: {EMAIL}, телефон: {PHONE_HTML}, Telegram: @voicetask_proo_bot, сайт: <a href="{SITE}">{SITE}</a> (далее — <strong>Лицензиар</strong>), публикует настоящую оферту, адресованную любому дееспособному лицу (далее — <strong>Пользователь</strong>), о заключении лицензионного договора на использование программы для ЭВМ «{APP}» на изложенных ниже условиях.</p>
 <p>Оферта является публичной в соответствии со статьёй 437 Гражданского кодекса РФ. Акцепт оферты означает заключение договора на условиях оферты.</p>
 <hr>
 <h2>1. Термины</h2>
@@ -309,7 +313,7 @@ offer = f'''<p>{NAME}, ИНН {INN}, применяющий специальны
 <p>11.1. Претензии направляются на e-mail {EMAIL} или в Бот. Срок ответа — 30 календарных дней.</p>
 <p>11.2. При недостижении согласия спор рассматривается в суде по законодательству РФ, для потребителей — с учётом законодательства о защите прав потребителей.</p>
 <h2>12. Реквизиты Лицензиара</h2>
-<p>{NAME}<br>ИНН: {INN}<br>Статус: самозанятый (налог на профессиональный доход)<br>Город: Краснодар<br>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Telegram: <a href="{BOT}">@voicetask_proo_bot</a><br>Сайт: <a href="{SITE}">{SITE}</a></p>'''
+<p>{NAME}<br>ИНН: {INN}<br>Статус: самозанятый (налог на профессиональный доход)<br>Город: Краснодар<br>E-mail: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Телефон: {PHONE_HTML}<br>Telegram: <a href="{BOT}">@voicetask_proo_bot</a><br>Сайт: <a href="{SITE}">{SITE}</a></p>'''
 
 refund = f'''<p>Настоящая Политика является частью <a href="offer.html">Публичной оферты</a> и определяет порядок возврата денег за Pro в приложении «{APP}».</p>
 <h2>1. Общий принцип</h2>
