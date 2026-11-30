@@ -7,7 +7,7 @@ BOT='https://t.me/voicetask_proo_bot'
 CH='https://t.me/voicetask_app'
 APK_RELEASE='https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk'
 APK_HREF=RUSTORE  # до релиза кнопка ведёт в RuStore; после релиза: APK_HREF=APK_RELEASE
-EMAIL='viskor20@gmail.com'
+EMAIL='zarias@yandex.ru'
 NAME='Скорицкий Виталий Владимирович'
 INN='911005905782'
 APP='Голосовые заметки'
