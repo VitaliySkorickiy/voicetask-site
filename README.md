@@ -4,9 +4,9 @@
 
 Адрес: https://vitaliyskorickiy.github.io/voicetask-site/
 
-- index.html — главная: описание, возможности, скачать, цена, как купить, документы, контакты
+- index.html — главная: описание, возможности, скачать, купить Pro (форма Robokassa в блоке #robokassa-payment), как получить ключ, документы, контакты
 - privacy.html — политика конфиденциальности (ссылка для RuStore)
-- offer.html — публичная оферта: Pro 199 ₽ один раз, СБП, ключ в Telegram-боте
+- offer.html — публичная оферта: Pro 199 ₽ один раз, оплата на сайте через Robokassa или СБП в боте, ключ на e-mail и/или в Telegram-боте
 - refund.html, consent.html, disclaimer.html — остальные документы
 
 ## Кнопка «Скачать APK»
