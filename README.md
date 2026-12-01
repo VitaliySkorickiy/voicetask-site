@@ -11,11 +11,9 @@
 
 ## Кнопка «Скачать APK»
 
-Сейчас ведёт в RuStore. После выхода APK:
-1. Releases → Draft a new release → тег v1.6.0 → прикрепить файл, переименованный в `voicetask.apk` → Publish release.
-2. В `index.html` в строке с `id="apk"` заменить href на
-   https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk
-Дальше при каждом новом релизе достаточно прикрепить новый `voicetask.apk` — ссылка не меняется.
+Кнопка «Скачать APK» ведёт на
+https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk
+При каждом новом релизе достаточно прикрепить новый `voicetask.apk` к релизу с тегом (например v1.6.0) и отметить его как latest — ссылка не меняется. Кнопка «Открыть в RuStore» остаётся рядом.
 
 Скриншоты в `screens/` — настоящие, со страницы RuStore (версия 1.5.2). Карточки в `slides/` — рекламные макеты, не скриншоты.
 
