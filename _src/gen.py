@@ -6,7 +6,7 @@ RUSTORE='https://www.rustore.ru/catalog/app/ru.vitaliyskorickiy.voicetask'
 BOT='https://t.me/voicetask_proo_bot'
 CH='https://t.me/voicetask_app'
 APK_RELEASE='https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk'
-APK_HREF=RUSTORE  # до релиза кнопка ведёт в RuStore; после релиза: APK_HREF=APK_RELEASE
+APK_HREF=APK_RELEASE  # кнопка «Скачать APK» ведёт на GitHub Release; RuStore остаётся второй ссылкой
 EMAIL='zarias@yandex.ru'
 PHONE='+7 978 702-45-85'
 PHONE_TEL='+79787024585'
@@ -138,7 +138,7 @@ index_body = f'''<main>
     <h2>Скачать приложение</h2>
     <p class="lead">Приложение бесплатное. Только для Android. Установите его из RuStore или файлом APK.</p>
     <div class="actions">
-      <!-- КНОПКА «СКАЧАТЬ APK»: после публикации релиза замените href на https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk -->
+      <!-- Кнопка «Скачать APK» ведёт на GitHub Release: APK_RELEASE -->
       <a class="btn" id="apk" href="{APK_HREF}">Скачать APK</a>
       <a class="btn ghost" href="{RUSTORE}">Открыть в RuStore</a>
       <a class="btn ghost" href="{BOT}">Получить в Telegram</a>
@@ -392,11 +392,9 @@ open(os.path.join(OUT,'README.md'),'w').write(f'''# Сайт «{APP} Offline»
 
 ## Кнопка «Скачать APK»
 
-Сейчас ведёт в RuStore. После выхода APK:
-1. Releases → Draft a new release → тег v1.6.0 → прикрепить файл, переименованный в `voicetask.apk` → Publish release.
-2. В `index.html` в строке с `id="apk"` заменить href на
-   https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk
-Дальше при каждом новом релизе достаточно прикрепить новый `voicetask.apk` — ссылка не меняется.
+Кнопка «Скачать APK» ведёт на
+https://github.com/VitaliySkorickiy/voicetask-site/releases/latest/download/voicetask.apk
+При каждом новом релизе достаточно прикрепить новый `voicetask.apk` к релизу с тегом (например v1.6.0) и отметить его как latest — ссылка не меняется. Кнопка «Открыть в RuStore» остаётся рядом.
 
 Скриншоты в `screens/` — настоящие, со страницы RuStore (версия 1.5.2). Карточки в `slides/` — рекламные макеты, не скриншоты.
 
